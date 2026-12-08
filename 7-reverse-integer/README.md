@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium
 **Tags:** Math
-**Runtime:** 46 ms | **Memory:** 56 MB
+**Runtime:** 55 ms | **Memory:** 62.9 MB
 **Link:** https://leetcode.com/problems/reverse-integer/
 
 ---
